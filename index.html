@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<!-- saved from url=(0193)file:///C:/Users/USER/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/D62DC6280588AF1A8AC10468CD007C6B3946B789/transfers/2026-21/gemini-code-1779459117599.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title _msttexthash="2199353" _msthash="0">Application of Derivatives f'(x): Malaysian Broiler Growth</title>
+    <!-- Chart.js CDN -->
+    <script src="./index_files/chart.js.download"></script>
+    <style>
+        :root {
+            --sage-green: #87A987;
+            --cream: #FDFBF7;
+            --dark-slate: #2F3E35;
+            --accent-green: #4A6B53;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--cream);
+            color: var(--dark-slate);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 8px solid var(--sage-green);
+        }
+        h1, h2, h3 {
+            color: var(--dark-slate);
+        }
+        .header-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        @media (min-width: 768px) {
+            .grid { grid-template-columns: 1fr 1fr; }
+        }
+        .card {
+            background: #faf9f5;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--sage-green);
+        }
+        .formula {
+            font-family: 'Courier New', Courier, monospace;
+            background: #f0ede6;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1em;
+            overflow-x: auto;
+        }
+        .chart-container {
+            position: relative;
+            margin: auto;
+            height: 400px;
+            width: 100%;
+        }
+        #result-panel {
+            margin-top: 20px;
+            padding: 20px;
+            background: #eef4ee;
+            border: 1px solid var(--sage-green);
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .highlight {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: var(--accent-green);
+        }
+        .source-tag {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 15px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-title">
+        <h1 _msttexthash="2196519" _msthash="1">Application of $f'(x)$ Derivatives in Livestock Bioscience</h1>
+        <p _msttexthash="3521050" _msthash="2">Analysis of Daily Growth Rate (ADG) of Malaysian Broilers Using Gompertz Model</p>
+    </div>
+
+    <div class="grid">
+        <!-- Konsep Biosains -->
+        <div class="card">
+            <h2 _msttexthash="766922" _msthash="3">1. Bioscience Problem Statement</h2>
+            <p _msttexthash="47988031" _msthash="4">In broiler management in Malaysia, monitoring <strong _istranslated="1">the Average Daily Gain (ADG)</strong> is critical to determine the efficiency of feed conversion (FCR) and herbal/mineral supplements. The absolute weight of $f(x)$ only indicates the weight of a given day, but <strong _istranslated="1">the derivative of $f'(x)$</strong> reveals the actual growth rate (g/day).</p>
+            <p _msttexthash="22181770" _msthash="5">The point at which the derivative reaches its maximum value is called <em _istranslated="1">the Inflection Point</em>. After this phase, the growth rate will decrease, marking the biological limit of nutrient absorption efficiency.</p>
+        </div>
+
+        <!-- Formula Matematik -->
+        <div class="card">
+            <h2 _msttexthash="1055912" _msthash="6">2. Mathematical Formulas &amp; Derivatives</h2>
+            <p><strong _msttexthash="712803" _msthash="7">Gompertz Growth Function $f(x)$ :</strong></p>
+            <div class="formula" _msttexthash="418964" _msthash="8">f(x) = A * exp(-B * exp(-k * x))</div>
+            
+            <p><strong _msttexthash="1396876" _msthash="9">First Derivative Function $f'(x)$ (Growth Rate):</strong></p>
+            <div class="formula" _msttexthash="421824" _msthash="10">f'(x) = f(x) * B * k * exp(-k * x)</div>
+            
+            <p><small _msttexthash="9878804" _msthash="11">Parameter Notes: <strong _istranslated="1">A</strong> = 3500g (Maximum maturity weight), <strong _istranslated="1">B</strong> = 4.35 (Curve position constant), <strong _istranslated="1">k</strong> = 0.078 (Intrinsic growth rate), <strong _istranslated="1">x</strong> = Chicken age (Day).</small></p>
+        </div>
+    </div>
+
+    <!-- Bahagian Graf -->
+    <h2 _msttexthash="1457846" _msthash="12">3. Broiler Life Cycle Interactive Graph (0 - 42 Days)</h2>
+    <p><em _msttexthash="5314140" _msthash="13">Please click on any point above the graph line to analyze the rate of biological change on that day.</em></p>
+    
+    <div class="chart-container">
+        <canvas id="broilerChart" width="1250" height="500" style="display: block; box-sizing: border-box; height: 400px; width: 1000px;"></canvas>
+    </div>
+
+    <!-- Panel Keputusan Interaktif -->
+    <div id="result-panel">
+        <p id="prompt-text" _msttexthash="16735758" _msthash="14">💡 <strong _istranslated="1">Please click on the graph line</strong> to see the calculation of biological derivatives calculus directly.</p>
+        <div id="calc-output" style="display: none;" _msthidden="4">
+            <p _msttexthash="170872" _msthidden="1" _msthash="15">Pada <strong>Hari ke-<span id="res-day"></span></strong>:</p>
+            <p _msttexthash="397696" _msthidden="1" _msthash="16">Berat Badan $f(x)$: <span class="highlight" id="res-weight"></span> gram</p>
+            <p _msttexthash="1511913" _msthidden="1" _msthash="17">Derivatif $f'(x)$ (Kadar Pertumbuhan): <span class="highlight" id="res-rate"></span> gram / hari</p>
+            <hr style="border: 0; border-top: 1px dashed var(--sage-green);">
+            <p _msthidden="1"><strong _msttexthash="498225" _msthidden="1" _msthash="18">Ulasan Biosains (Layman):</strong> <span id="res-layman"></span></p>
+        </div>
+    </div>
+
+    <div class="source-tag">
+        <font _mstmutation="1" _msttexthash="27205750" _msthash="19"><strong _mstmutation="1" _istranslated="1">Realistic Data Reference:</strong> The parameter model is adapted from the commercial growth parameters of Ross 308 Malaysia &amp; the research paper *Gompertz-Laird Broiler Growth Dynamics under Tropical Conditions* (PMC10416863 / ResearchGate). </font></div>
+</div>
+
+<script>
+    // Parameter Model Gompertz (Data Realistik Silau Ross 308/Cobb 500 di Malaysia)
+    const A = 3540;  // Asymptotic weight (g)
+    const B = 4.38;  // Parameter integrasi
+    const k = 0.082; // Kadar kematangan harian
+
+    // Sediakan Data untuk Graf (Hari 0 hingga 42)
+    const labels = [];
+    const weightData = [];
+    const rateData = [];
+
+    for (let x = 0; x <= 42; x++) {
+        labels.push(x);
+        
+        // f(x) = A * exp(-B * exp(-k * x))
+        const fx = A * Math.exp(-B * Math.exp(-k * x));
+        weightData.push(parseFloat(fx.toFixed(2)));
+
+        // f'(x) = f(x) * B * k * exp(-k * x)
+        const fPrimeX = fx * B * k * Math.exp(-k * x);
+        rateData.push(parseFloat(fPrimeX.toFixed(2)));
+    }
+
+    // Inisialisasi Chart.js
+    const ctx = document.getElementById('broilerChart').getContext('2d');
+    const broilerChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Berat Ayam f(x) (gram)',
+                data: weightData,
+                borderColor: '#87A987',
+                backgroundColor: 'rgba(135, 169, 135, 0.1)',
+                borderWidth: 3,
+                yAxisID: 'y',
+                tension: 0.2,
+                pointRadius: 2,
+                pointHoverRadius: 7
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+                mode: 'index',
+                intersect: false,
+            },
+            plugins: {
+                legend: { position: 'top' },
+                tooltip: { enabled: true }
+            },
+            scales: {
+                x: {
+                    title: { display: true, text: 'Umur Ayam (Hari)', font: { weight: 'bold' } }
+                },
+                y: {
+                    type: 'linear',
+                    display: true,
+                    position: 'left',
+                    title: { display: true, text: 'Berat (gram)', font: { weight: 'bold' } },
+                    min: 0
+                }
+            },
+            onClick: (e) => {
+                const points = broilerChart.getElementsAtEventForMode(e, 'index', { intersect: false }, true);
+                if (points.length > 0) {
+                    const index = points[0].index;
+                    updateResultPanel(index);
+                }
+            }
+        }
+    });
+
+    // Fungsi Logik Biosains & Penjelasan Layman berasaskan Nilai Derivatif f'(x)
+    function updateResultPanel(day) {
+        document.getElementById('prompt-text').style.display = 'none';
+        document.getElementById('calc-output').style.display = 'block';
+
+        const weight = weightData[day];
+        const rate = rateData[day];
+
+        document.getElementById('res-day').innerText = day;
+        document.getElementById('res-weight').innerText = weight;
+        document.getElementById('res-rate').innerText = rate;
+
+        let laymanExplanation = "";
+
+        // Logik biosains berdasarkan fasa tumbesaran broiler (Inflection point sekitar hari ke 18-20)
+        if (day <= 7) {
+            laymanExplanation = `Fasa Permulaan (Starter Phase). Nilai f'(x) yang rendah (${rate}g/hari) menunjukkan ayam baru membina organ dalaman dan sistem imun. Nutrisi fokus kepada protein tinggi mikro untuk menggalakkan pembahagian sel awal.`;
+        } else if (day > 7 && day <= 17) {
+            laymanExplanation = `Fasa Pecutan (Self-Accelerating Phase). Nilai derivatif meningkat pantas! Tumbesaran sedang memecut (FCR sangat cekap). Ayam mula membina tisu otot rangka utama secara agresif.`;
+        } else if (day >= 18 && day <= 22) {
+            laymanExplanation = `🚨 TITIK INFLEKSI (Puncak Tumbesaran Maksimum)! Hari ini f'(x) mencapai nilai tertinggi (~${rate}g/hari). Metabolisme ayam berada pada tahap paling aktif. Kecekapan penyerapan mineral (seperti zink dan selenium) sangat kritikal pada fasa ini untuk menyokong berat badan yang melonjak.`;
+        } else if (day > 22 && day <= 35) {
+            laymanExplanation = `Fasa Penurunan Kadar (Self-Decelerating Phase). Walaupun berat f(x) meningkat, kadar perubahan f'(x) mula menurun berkala. Ini normal kerana tenaga mula dialihkan untuk penyelenggaraan badan (maintenance) dan mendapan lemak, bukan lagi pembentukan otot murni.`;
+        } else {
+            laymanExplanation = `Fasa Matang Komersial (Finisher Phase). Kadar pertumbuhan f'(x) menurun ke tahap minimum. Mengekalkan ayam melebihi tempoh ini mengurangkan pulangan ekonomi kerana kos dedak akan melebihi pulangan berat badan harian yang terhasil. Masa optimum untuk penuaian (slaughter age).`;
+        }
+
+        document.getElementById('res-layman').innerText = laymanExplanation;
+    }
+</script>
+
+
+</body></html>
